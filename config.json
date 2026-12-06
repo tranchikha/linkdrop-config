@@ -1,11 +1,11 @@
 {
   "tiktok": { "startWaitS": 30, "maxWaitS": 600, "pauseS": 1 },
   "otherPauseS": 5,
-  "banner": { "vi": "", "en": "" },
+  "banner": { "vi": "Biểu ngữ thử nghiệm", "en": "Test banner message" },
   "sites": {
     "tiktok": { "disabled": false, "vi": "", "en": "" },
     "instagram": { "disabled": false, "vi": "", "en": "" },
-    "threads": { "disabled": false, "vi": "", "en": "" },
+    "threads": { "disabled": true, "vi": "Threads tạm tắt để thử", "en": "Threads is off for a test" },
     "facebook": { "disabled": false, "vi": "", "en": "" }
   }
 }
