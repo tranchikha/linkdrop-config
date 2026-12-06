@@ -1,6 +1,6 @@
 {
   "tiktok": { "startWaitS": 30, "maxWaitS": 600, "pauseS": 1 },
-  "otherPauseS": 5,
+  "otherPauseS": 2,
   "banner": { "vi": "", "en": "" },
   "sites": {
     "tiktok": { "disabled": false, "vi": "", "en": "" },
