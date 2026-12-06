@@ -1,0 +1,11 @@
+{
+  "tiktok": { "startWaitS": 30, "maxWaitS": 600, "pauseS": 1 },
+  "otherPauseS": 5,
+  "banner": { "vi": "", "en": "" },
+  "sites": {
+    "tiktok": { "disabled": false, "vi": "", "en": "" },
+    "instagram": { "disabled": false, "vi": "", "en": "" },
+    "threads": { "disabled": false, "vi": "", "en": "" },
+    "facebook": { "disabled": false, "vi": "", "en": "" }
+  }
+}
